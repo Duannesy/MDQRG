@@ -1,0 +1,13 @@
+# data and weights are distributed separately
+images/
+latest.tar
+*.pth
+*.tar
+*.tar.gz
+
+# training artefacts
+runs/
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
